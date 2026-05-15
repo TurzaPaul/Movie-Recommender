@@ -1,0 +1,27 @@
+requirements.txt
+streamlit==1.28.1
+pandas==2.0.3
+numpy==1.24.3
+faiss-cpu==1.7.4
+sentence-transformers==2.2.2
+requests==2.31.0
+fuzzywuzzy==0.18.0
+python-Levenshtein==0.21.1
+Pillow==10.0.0
+bcrypt==4.0.1
+streamlit-cookies-manager==0.2.1
+
+
+
+# pip install streamlit==1.41.0
+# pip install pandas==2.1.4
+# pip install numpy==1.26.4
+# pip install faiss-cpu
+# pip install torch==2.1.0 --index-url https://download.pytorch.org/whl/cpu
+# pip install transformers==4.40.0
+# pip install sentence-transformers==2.7.0
+# pip install requests==2.31.0
+# pip install fuzzywuzzy==0.18.0
+# pip install python-Levenshtein==0.21.1
+# pip install bcrypt==4.0.1
+# pip install Pillow==10.0.0

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pkl
+*.npy
+*.faiss
+*.csv
+artifacts/
+.streamlit/secrets.toml
+data/*.db
